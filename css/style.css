@@ -1,0 +1,4001 @@
+/* =========================================================
+   JANY'S WEAR — STYLE.CSS COMPLET
+   Design : élégant / moderne / féminin / premium
+========================================================= */
+
+
+/* =========================================================
+   IMPORT DES POLICES
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================================================
+   VARIABLES
+========================================================= */
+
+:root {
+
+    --black: #21191d;
+    --black-soft: #34272c;
+
+    --white: #ffffff;
+    --cream: #fffaf8;
+    --cream-dark: #f8efed;
+
+    --pink: #e9b5c7;
+    --pink-light: #f7dfe7;
+    --pink-dark: #bd718f;
+
+    --gold: #b28b43;
+    --gold-light: #dfc47d;
+
+    --text: #30272b;
+    --muted: #887b80;
+
+    --border: rgba(48, 39, 43, .10);
+
+    --shadow:
+        0 20px 60px rgba(35, 20, 27, .10);
+
+    --radius: 16px;
+
+    --transition:
+        .35s cubic-bezier(.2, .8, .2, 1);
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family:
+        "DM Sans",
+        Arial,
+        sans-serif;
+
+    color: var(--text);
+
+    background:
+        var(--cream);
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+}
+
+
+img {
+
+    display: block;
+
+    width: 100%;
+
+    object-fit: cover;
+}
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+}
+
+
+button,
+input,
+select {
+
+    font-family: inherit;
+}
+
+
+button {
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+
+    background:
+        var(--cream);
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background:
+        var(--pink-dark);
+
+    border-radius: 20px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background:
+        var(--gold);
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.header {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background:
+        rgba(255, 250, 248, .82);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    border-bottom:
+        1px solid
+        rgba(48, 39, 43, .06);
+
+    transition:
+        background var(--transition),
+        box-shadow var(--transition);
+}
+
+
+.header:hover {
+
+    background:
+        rgba(255, 250, 248, .95);
+
+    box-shadow:
+        0 10px 40px
+        rgba(35, 20, 27, .06);
+}
+
+
+.navbar {
+
+    width:
+        min(1200px, 92%);
+
+    min-height: 82px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color:
+        var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.logo span {
+
+    color:
+        var(--gold);
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+}
+
+
+.logo::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -5px;
+
+    width: 0;
+    height: 1px;
+
+    background:
+        var(--gold);
+
+    transition:
+        width .4s ease;
+}
+
+
+.logo:hover::after {
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   LIENS NAVIGATION
+========================================================= */
+
+.nav-links {
+
+    list-style: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+.nav-links a {
+
+    position: relative;
+
+    color:
+        var(--text);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition:
+        color var(--transition);
+}
+
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        var(--gold);
+
+    border-radius: 5px;
+
+    transition:
+        width var(--transition);
+}
+
+
+.nav-links a:hover {
+
+    color:
+        var(--pink-dark);
+}
+
+
+.nav-links a:hover::after {
+
+    width: 22px;
+}
+
+
+/* =========================================================
+   MENU MOBILE
+========================================================= */
+
+.menu-btn {
+
+    display: none;
+
+    border: none;
+
+    background: none;
+
+    color:
+        var(--black);
+
+    font-size: 25px;
+}
+
+
+/* =========================================================
+   BOUTONS GÉNÉRAUX
+========================================================= */
+
+.btn {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding:
+        15px
+        25px;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            110deg,
+            var(--black),
+            #47343c
+        );
+
+    color:
+        white;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: .3px;
+
+    box-shadow:
+        0 12px 30px
+        rgba(35, 20, 27, .15);
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+
+.btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 70%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.18),
+            transparent
+        );
+
+    transform:
+        skewX(-20deg);
+
+    transition:
+        left .6s ease;
+}
+
+
+.btn:hover::before {
+
+    left: 130%;
+}
+
+
+.btn:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 18px 38px
+        rgba(35, 20, 27, .22);
+}
+
+
+.btn-outline {
+
+    color:
+        var(--black);
+
+    background:
+        transparent;
+
+    border:
+        1px solid
+        rgba(48,39,43,.18);
+
+    box-shadow: none;
+}
+
+
+.btn-outline:hover {
+
+    color:
+        white;
+
+    background:
+        var(--black);
+}
+
+
+/* =========================================================
+   HERO — GRAND DRESSING
+========================================================= */
+
+.wardrobe-hero {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    padding:
+        140px
+        20px
+        70px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 55%,
+            rgba(233,185,202,.30),
+            transparent 32%
+        ),
+
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(201,165,94,.12),
+            transparent 25%
+        ),
+
+        var(--cream);
+}
+
+
+/* =========================================================
+   GLOW
+========================================================= */
+
+.wardrobe-glow {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(80px);
+
+    animation:
+        wardrobeGlow
+        8s
+        ease-in-out
+        infinite;
+}
+
+
+.glow-one {
+
+    width: 350px;
+    height: 350px;
+
+    left: 5%;
+    top: 25%;
+
+    background:
+        rgba(235,182,202,.20);
+}
+
+
+.glow-two {
+
+    width: 300px;
+    height: 300px;
+
+    right: 5%;
+    bottom: 10%;
+
+    background:
+        rgba(200,166,98,.13);
+
+    animation-delay:
+        -4s;
+}
+
+
+/* =========================================================
+   INTRO DRESSING
+========================================================= */
+
+.wardrobe-intro {
+
+    position: relative;
+
+    z-index: 40;
+
+    max-width: 650px;
+
+    margin-bottom: 10px;
+
+    animation:
+        wardrobeIntro
+        1s
+        cubic-bezier(.2,.8,.2,1)
+        both;
+}
+
+
+.wardrobe-eyebrow {
+
+    margin-bottom: 12px;
+
+    color:
+        var(--gold);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 5px;
+}
+
+
+.wardrobe-intro h1 {
+
+    margin: 0;
+
+    color:
+        var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(48px, 7vw, 78px);
+
+    line-height: .95;
+
+    letter-spacing: -3px;
+}
+
+
+.wardrobe-intro h1 span {
+
+    color:
+        var(--pink-dark);
+}
+
+
+.wardrobe-intro p:last-child {
+
+    max-width: 500px;
+
+    margin:
+        17px
+        auto
+        0;
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   SCÈNE ARMOIRE
+========================================================= */
+
+.wardrobe-scene {
+
+    position: relative;
+
+    width:
+        min(650px, 95vw);
+
+    height: 480px;
+
+    perspective:
+        1600px;
+
+    animation:
+        wardrobeFloat
+        6s
+        ease-in-out
+        infinite;
+
+    transition:
+        transform .8s ease;
+}
+
+
+/* =========================================================
+   OMBRE
+========================================================= */
+
+.wardrobe-shadow {
+
+    position: absolute;
+
+    z-index: 0;
+
+    left: 50%;
+    bottom: 18px;
+
+    width: 570px;
+    height: 55px;
+
+    transform:
+        translateX(-50%);
+
+    border-radius: 50%;
+
+    background:
+        rgba(45,25,35,.18);
+
+    filter:
+        blur(20px);
+
+    transition:
+        transform .8s ease,
+        opacity .8s ease;
+}
+
+
+/* =========================================================
+   ARMOIRE
+========================================================= */
+
+.wardrobe {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 50%;
+    bottom: 30px;
+
+    width: 560px;
+    height: 410px;
+
+    transform:
+        translateX(-50%);
+
+    border-radius:
+        12px
+        12px
+        6px
+        6px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #3b292e,
+            #1c1518 45%,
+            #2e2025
+        );
+
+    box-shadow:
+
+        0 35px 70px
+        rgba(35,20,27,.30),
+
+        inset
+        0 0 0 2px
+        rgba(255,255,255,.07),
+
+        inset
+        0 3px
+        rgba(255,255,255,.10);
+}
+
+
+/* =========================================================
+   INTÉRIEUR
+========================================================= */
+
+.wardrobe-interior {
+
+    position: absolute;
+
+    inset:
+        18px
+        18px
+        25px
+        18px;
+
+    overflow: hidden;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f7dce5,
+            #e9b5c8
+        );
+
+    box-shadow:
+        inset
+        0 0 40px
+        rgba(50,25,35,.25);
+
+    transition:
+        box-shadow 1s ease;
+}
+
+
+/* =========================================================
+   LUMIÈRE INTÉRIEURE
+========================================================= */
+
+.wardrobe-light {
+
+    position: absolute;
+
+    z-index: 2;
+
+    left: 50%;
+    top: 45%;
+
+    width: 450px;
+    height: 350px;
+
+    transform:
+        translate(-50%,-50%);
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(255,245,220,.90),
+            rgba(255,215,230,.45) 35%,
+            transparent 72%
+        );
+
+    filter:
+        blur(20px);
+
+    opacity: .08;
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+
+/* =========================================================
+   BARRE
+========================================================= */
+
+.clothes-bar {
+
+    position: absolute;
+
+    z-index: 5;
+
+    top: 58px;
+    left: 60px;
+    right: 60px;
+
+    height: 7px;
+
+    border-radius: 10px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #80642f,
+            #e2c477,
+            #8b6e37
+        );
+
+    box-shadow:
+        0 4px 10px
+        rgba(70,40,20,.25);
+}
+
+
+/* =========================================================
+   CINTRES
+========================================================= */
+
+.hanger {
+
+    position: absolute;
+
+    z-index: 4;
+
+    top: 60px;
+
+    width: 70px;
+    height: 180px;
+}
+
+
+.hanger-1 {
+    left: 70px;
+}
+
+
+.hanger-2 {
+    left: 160px;
+}
+
+
+.hanger-3 {
+    right: 160px;
+}
+
+
+.hanger-4 {
+    right: 70px;
+}
+
+
+.hanger-hook {
+
+    position: absolute;
+
+    top: -1px;
+    left: 50%;
+
+    width: 18px;
+    height: 25px;
+
+    transform:
+        translateX(-50%);
+
+    border:
+        3px solid
+        #d3b56c;
+
+    border-bottom: none;
+
+    border-radius:
+        50%
+        50%
+        0
+        0;
+}
+
+
+.hanger-clothes {
+
+    position: absolute;
+
+    top: 17px;
+    left: 50%;
+
+    width: 64px;
+    height: 145px;
+
+    transform:
+        translateX(-50%);
+
+    border-radius:
+        8px
+        8px
+        20px
+        20px;
+
+    box-shadow:
+        0 10px 20px
+        rgba(50,25,35,.15);
+}
+
+
+.hanger-1 .hanger-clothes {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8eef1,
+            #c98ca4
+        );
+}
+
+
+.hanger-2 .hanger-clothes {
+
+    background:
+        linear-gradient(
+            135deg,
+            #30242a,
+            #59404b
+        );
+}
+
+
+.hanger-3 .hanger-clothes {
+
+    background:
+        linear-gradient(
+            135deg,
+            #e5ce8e,
+            #b18e47
+        );
+}
+
+
+.hanger-4 .hanger-clothes {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5e2e8,
+            #ffffff
+        );
+}
+
+
+/* =========================================================
+   ÉTAGÈRES
+========================================================= */
+
+.wardrobe-shelf {
+
+    position: absolute;
+
+    left: 35px;
+    right: 35px;
+
+    height: 8px;
+
+    border-radius: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #8d6d3a,
+            #d8bb73,
+            #8d6d3a
+        );
+
+    box-shadow:
+        0 7px 15px
+        rgba(60,30,40,.15);
+}
+
+
+.shelf-one {
+
+    bottom: 105px;
+}
+
+
+.shelf-two {
+
+    bottom: 47px;
+}
+
+
+/* =========================================================
+   SAC
+========================================================= */
+
+.wardrobe-bag {
+
+    position: absolute;
+
+    z-index: 6;
+
+    left: 75px;
+    bottom: 55px;
+
+    width: 75px;
+    height: 55px;
+
+    border-radius:
+        8px
+        8px
+        12px
+        12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #292024,
+            #57404a
+        );
+
+    box-shadow:
+        0 10px 15px
+        rgba(50,25,35,.18);
+}
+
+
+.wardrobe-bag::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 18px;
+    top: -22px;
+
+    width: 40px;
+    height: 28px;
+
+    border:
+        5px solid
+        #bd9c56;
+
+    border-bottom: none;
+
+    border-radius:
+        30px
+        30px
+        0
+        0;
+}
+
+
+/* =========================================================
+   CHAUSSURES
+========================================================= */
+
+.wardrobe-shoe {
+
+    position: absolute;
+
+    z-index: 6;
+
+    width: 85px;
+    height: 28px;
+
+    border-radius:
+        70%
+        20%
+        20%
+        50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4d9e2,
+            #c78ba0
+        );
+
+    box-shadow:
+        0 7px 12px
+        rgba(50,25,35,.15);
+}
+
+
+.shoe-one {
+
+    right: 75px;
+    bottom: 61px;
+
+    transform:
+        rotate(-8deg);
+}
+
+
+.shoe-two {
+
+    right: 55px;
+    bottom: 32px;
+
+    transform:
+        rotate(7deg);
+
+    background:
+        linear-gradient(
+            135deg,
+            #2c2227,
+            #67505a
+        );
+}
+
+
+/* =========================================================
+   PANNEAU LOGO INTÉRIEUR
+========================================================= */
+
+.wardrobe-sign {
+
+    position: absolute;
+
+    z-index: 10;
+
+    left: 50%;
+    bottom: 45px;
+
+    transform:
+        translateX(-50%);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding:
+        10px
+        20px;
+
+    background:
+        rgba(255,255,255,.80);
+
+    border:
+        1px solid
+        rgba(170,130,70,.25);
+
+    box-shadow:
+        0 10px 25px
+        rgba(60,30,40,.12);
+
+    opacity: .95;
+}
+
+
+.wardrobe-sign small {
+
+    color:
+        var(--gold);
+
+    font-size: 7px;
+
+    letter-spacing: 4px;
+}
+
+
+.wardrobe-sign strong {
+
+    color:
+        #2a2024;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 20px;
+
+    letter-spacing: 3px;
+}
+
+
+.wardrobe-sign span {
+
+    color:
+        #9b858d;
+
+    font-size: 6px;
+
+    letter-spacing: 3px;
+}
+
+
+/* =========================================================
+   PORTES
+========================================================= */
+
+.wardrobe-door {
+
+    position: absolute;
+
+    z-index: 20;
+
+    top: 10px;
+    bottom: 18px;
+
+    width: 50%;
+
+    transform-style:
+        preserve-3d;
+
+    transition:
+        transform
+        1.4s
+        cubic-bezier(.16,.8,.2,1);
+}
+
+
+.door-left {
+
+    left: 0;
+
+    transform-origin:
+        left center;
+}
+
+
+.door-right {
+
+    right: 0;
+
+    transform-origin:
+        right center;
+}
+
+
+/* =========================================================
+   CADRE
+========================================================= */
+
+.door-frame {
+
+    position: absolute;
+
+    inset: 0;
+
+    padding: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #443136,
+            #1b1518
+        );
+
+    box-shadow:
+
+        inset
+        0 0 0 2px
+        rgba(255,255,255,.06),
+
+        10px 15px 30px
+        rgba(30,15,20,.22);
+}
+
+
+.door-panel {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(220,190,120,.35);
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #312329,
+            #171215 55%,
+            #392a30
+        );
+}
+
+
+.door-decoration {
+
+    position: absolute;
+
+    inset: 30px;
+
+    border:
+        1px solid
+        rgba(215,183,108,.25);
+
+    pointer-events: none;
+}
+
+
+.door-decoration::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 10px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.04);
+}
+
+
+/* =========================================================
+   LOGO SUR PORTES
+========================================================= */
+
+.door-logo {
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform:
+        translate(-50%,-50%);
+
+    color:
+        #ead7dc;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 24px;
+
+    letter-spacing: 4px;
+
+    white-space: nowrap;
+}
+
+
+.door-logo span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color:
+        var(--gold-light);
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 7px;
+
+    letter-spacing: 5px;
+}
+
+
+/* =========================================================
+   POIGNÉES
+========================================================= */
+
+.door-handle {
+
+    position: absolute;
+
+    top: 50%;
+
+    width: 13px;
+    height: 70px;
+
+    transform:
+        translateY(-50%);
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #82672f,
+            #e4c77c,
+            #8c7037
+        );
+
+    box-shadow:
+        0 5px 12px
+        rgba(0,0,0,.25);
+}
+
+
+.door-left .door-handle {
+
+    right: 22px;
+}
+
+
+.door-right .door-handle {
+
+    left: 22px;
+}
+
+
+/* =========================================================
+   BASE ARMOIRE
+========================================================= */
+
+.wardrobe-base {
+
+    position: absolute;
+
+    z-index: 30;
+
+    left: -15px;
+    right: -15px;
+    bottom: -5px;
+
+    height: 22px;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #24191d,
+            #493238,
+            #24191d
+        );
+
+    box-shadow:
+        0 8px 15px
+        rgba(30,15,20,.25);
+}
+
+
+/* =========================================================
+   BOUTON DRESSING
+========================================================= */
+
+.wardrobe-button {
+
+    position: relative;
+
+    z-index: 50;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    min-width: 245px;
+
+    margin-top: -5px;
+
+    padding:
+        17px
+        24px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            110deg,
+            #171316,
+            #38272e
+        );
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 18px 40px
+        rgba(35,20,27,.20);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.wardrobe-button:hover {
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 25px 50px
+        rgba(35,20,27,.28);
+}
+
+
+.button-sparkle {
+
+    color:
+        var(--gold-light);
+
+    transition:
+        transform .5s ease;
+}
+
+
+.wardrobe-button:hover
+.button-sparkle {
+
+    transform:
+        rotate(180deg)
+        scale(1.2);
+}
+
+
+.button-arrow {
+
+    color:
+        var(--pink);
+
+    font-size: 18px;
+
+    transition:
+        transform .3s ease;
+}
+
+
+.wardrobe-button:hover
+.button-arrow {
+
+    transform:
+        translateX(6px);
+}
+
+
+.wardrobe-hint {
+
+    position: relative;
+
+    z-index: 30;
+
+    margin-top: 12px;
+
+    color:
+        #a99ba0;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   ARMOIRE OUVERTE
+========================================================= */
+
+.wardrobe-scene.opened {
+
+    animation: none;
+}
+
+
+.wardrobe-scene.opened
+.door-left {
+
+    transform:
+        rotateY(-105deg);
+}
+
+
+.wardrobe-scene.opened
+.door-right {
+
+    transform:
+        rotateY(105deg);
+}
+
+
+.wardrobe-scene.opened
+.wardrobe-light {
+
+    opacity: 1;
+
+    transform:
+        translate(-50%,-50%)
+        scale(1.25);
+}
+
+
+.wardrobe-scene.opened
+.wardrobe-interior {
+
+    box-shadow:
+
+        inset
+        0 0 80px
+        rgba(255,220,230,.8),
+
+        inset
+        0 0 30px
+        rgba(255,255,255,.5);
+}
+
+
+.wardrobe-scene.opened
+.wardrobe-shadow {
+
+    transform:
+        translateX(-50%)
+        scale(1.15);
+
+    opacity: .12;
+}
+
+
+/* =========================================================
+   TRANSITION
+========================================================= */
+
+.wardrobe-hero.going-catalogue {
+
+    animation:
+        wardrobeExit
+        .8s
+        ease
+        forwards;
+}
+
+
+.wardrobe-hero.going-catalogue
+.wardrobe-scene {
+
+    transform:
+        scale(1.06)
+        translateY(-20px);
+}
+
+
+.wardrobe-hero.going-catalogue
+.wardrobe-intro {
+
+    opacity: 0;
+
+    transform:
+        translateY(-25px);
+
+    transition:
+        .6s ease;
+}
+
+
+.wardrobe-hero.going-catalogue
+.wardrobe-button,
+.wardrobe-hero.going-catalogue
+.wardrobe-hint {
+
+    opacity: 0;
+
+    transform:
+        translateY(25px);
+
+    transition:
+        .5s ease;
+}
+
+
+/* =========================================================
+   CATÉGORIES
+========================================================= */
+
+.categories {
+
+    position: relative;
+
+    padding:
+        110px
+        5%;
+
+    background:
+        var(--white);
+}
+
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+}
+
+
+.section-title p {
+
+    margin-bottom: 8px;
+
+    color:
+        var(--gold);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 4px;
+}
+
+
+.section-title h2 {
+
+    color:
+        var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(32px, 4vw, 48px);
+
+    line-height: 1.1;
+}
+
+
+.category-grid {
+
+    width:
+        min(1150px, 100%);
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.category-card {
+
+    position: relative;
+
+    height: 390px;
+
+    overflow: hidden;
+
+    border-radius:
+        var(--radius);
+
+    background:
+        var(--black);
+
+    box-shadow:
+        0 15px 40px
+        rgba(35,20,27,.08);
+
+    transition:
+        transform .5s
+        cubic-bezier(.2,.8,.2,1),
+        box-shadow .5s ease;
+}
+
+
+.category-card img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: .82;
+
+    transition:
+        transform .7s ease,
+        opacity .5s ease;
+}
+
+
+.category-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(25,15,20,.85),
+            transparent 55%
+        );
+}
+
+
+.category-card > div {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 28px;
+    right: 28px;
+    bottom: 25px;
+}
+
+
+.category-card h3 {
+
+    color:
+        white;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 28px;
+}
+
+
+.category-card span {
+
+    display: inline-block;
+
+    margin-top: 5px;
+
+    color:
+        var(--pink-light);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    transition:
+        transform .3s ease;
+}
+
+
+.category-card:hover {
+
+    transform:
+        translateY(-10px);
+
+    box-shadow:
+        0 25px 55px
+        rgba(35,20,27,.18);
+}
+
+
+.category-card:hover img {
+
+    transform:
+        scale(1.08);
+
+    opacity: .95;
+}
+
+
+.category-card:hover span {
+
+    transform:
+        translateX(7px);
+}
+
+
+/* =========================================================
+   PRODUITS VEDETTES
+========================================================= */
+
+.featured {
+
+    padding:
+        110px
+        5%;
+
+    background:
+        var(--cream);
+}
+
+
+.product-grid {
+
+    width:
+        min(1150px, 100%);
+
+    margin:
+        0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.product-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        white;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        var(--radius);
+
+    box-shadow:
+        0 10px 35px
+        rgba(35,20,27,.05);
+
+    transition:
+        transform .45s
+        cubic-bezier(.2,.8,.2,1),
+        box-shadow .45s ease;
+}
+
+
+.product-card:hover {
+
+    transform:
+        translateY(-9px);
+
+    box-shadow:
+        0 25px 55px
+        rgba(35,20,27,.12);
+}
+
+
+.product-image {
+
+    position: relative;
+
+    height: 380px;
+
+    overflow: hidden;
+
+    background:
+        var(--cream-dark);
+}
+
+
+.product-image img {
+
+    height: 100%;
+
+    transition:
+        transform .7s
+        cubic-bezier(.2,.8,.2,1);
+}
+
+
+.product-card:hover
+.product-image img {
+
+    transform:
+        scale(1.07);
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.badge {
+
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    padding:
+        7px
+        11px;
+
+    border-radius:
+        30px;
+
+    color:
+        white;
+
+    background:
+        var(--pink-dark);
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   INFOS PRODUITS
+========================================================= */
+
+.product-info {
+
+    padding:
+        22px;
+}
+
+
+.product-info h3 {
+
+    color:
+        var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 20px;
+}
+
+
+.price {
+
+    margin:
+        7px
+        0
+        16px;
+
+    color:
+        var(--gold);
+
+    font-size: 13px;
+
+    font-weight: 800;
+}
+
+
+.product-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color:
+        var(--pink-dark);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    transition:
+        gap .3s ease,
+        color .3s ease;
+}
+
+
+.product-btn:hover {
+
+    gap: 14px;
+
+    color:
+        var(--black);
+}
+
+
+.center {
+
+    margin-top: 50px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   PAGE CATALOGUE
+========================================================= */
+
+.catalogue-hero {
+
+    min-height: 370px;
+
+    padding:
+        150px
+        20px
+        70px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(233,181,199,.30),
+            transparent 45%
+        ),
+
+        var(--cream-dark);
+}
+
+
+.catalogue-hero p {
+
+    color:
+        var(--gold);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 5px;
+}
+
+
+.catalogue-hero h1 {
+
+    margin:
+        12px
+        0;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(45px, 7vw, 72px);
+
+    line-height: 1;
+}
+
+
+.catalogue-hero span {
+
+    color:
+        var(--muted);
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   CATALOGUE
+========================================================= */
+
+.catalogue {
+
+    padding:
+        90px 5% 120px;
+
+    background:
+        var(--white);
+}
+
+
+/* =========================================================
+   FILTRES
+========================================================= */
+
+.filters {
+
+    width:
+        min(1150px, 100%);
+
+    margin:
+        0 auto 50px;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+.filter {
+
+    padding:
+        11px
+        20px;
+
+    border:
+        1px solid
+        rgba(48,39,43,.12);
+
+    border-radius:
+        40px;
+
+    color:
+        var(--muted);
+
+    background:
+        white;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    transition:
+        all .3s ease;
+}
+
+
+.filter:hover {
+
+    border-color:
+        var(--pink);
+
+    color:
+        var(--pink-dark);
+}
+
+
+.filter.active {
+
+    color:
+        white;
+
+    border-color:
+        var(--black);
+
+    background:
+        var(--black);
+
+    box-shadow:
+        0 8px 20px
+        rgba(35,20,27,.15);
+}
+
+
+/* =========================================================
+   CATALOGUE PRODUITS
+========================================================= */
+
+.catalogue-grid {
+
+    grid-template-columns:
+        repeat(4, 1fr);
+}
+
+
+.catalogue-product {
+
+    animation:
+        productAppear
+        .6s
+        both;
+}
+
+
+.catalogue-product .product-image {
+
+    height: 360px;
+}
+
+
+/* =========================================================
+   À PROPOS
+========================================================= */
+
+.about {
+
+    width:
+        min(1150px, 90%);
+
+    margin:
+        100px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+.about-image {
+
+    height: 520px;
+
+    overflow: hidden;
+
+    border-radius:
+        20px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+.about-image img {
+
+    height: 100%;
+
+    transition:
+        transform .8s ease;
+}
+
+
+.about-image:hover img {
+
+    transform:
+        scale(1.05);
+}
+
+
+.about-content {
+
+    max-width: 520px;
+}
+
+
+.gold-text {
+
+    margin-bottom: 12px;
+
+    color:
+        var(--gold);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 4px;
+}
+
+
+.about-content h2 {
+
+    margin-bottom: 25px;
+
+    color:
+        var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(35px, 5vw, 55px);
+
+    line-height: 1.05;
+}
+
+
+.about-content h2 span {
+
+    color:
+        var(--pink-dark);
+}
+
+
+.about-content p:not(.gold-text) {
+
+    margin-bottom: 15px;
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+
+.about-content .btn {
+
+    margin-top: 15px;
+}
+
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+.whatsapp-section {
+
+    position: relative;
+
+    margin-top: 80px;
+
+    padding:
+        100px
+        20px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2b2025,
+            #171215
+        );
+}
+
+
+.whatsapp-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    left: -100px;
+    top: -100px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(233,181,199,.12);
+
+    filter:
+        blur(50px);
+}
+
+
+.whatsapp-section h2 {
+
+    position: relative;
+
+    color:
+        white;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(30px, 5vw, 48px);
+}
+
+
+.whatsapp-section p {
+
+    position: relative;
+
+    margin:
+        12px
+        auto
+        25px;
+
+    color:
+        #c9bfc3;
+
+    font-size: 12px;
+}
+
+
+.whatsapp-btn {
+
+    position: relative;
+
+    display: inline-flex;
+
+    padding:
+        15px
+        25px;
+
+    border-radius:
+        50px;
+
+    color:
+        white;
+
+    background:
+        #249b61;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 12px 30px
+        rgba(0,0,0,.25);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.whatsapp-btn:hover {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        0 18px 35px
+        rgba(0,0,0,.35);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    padding:
+        70px 5% 25px;
+
+    color:
+        #c4b8bd;
+
+    background:
+        #171215;
+}
+
+
+.footer-content {
+
+    width:
+        min(1150px, 100%);
+
+    margin:
+        auto;
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 50px;
+}
+
+
+.footer-content h3 {
+
+    margin-bottom: 10px;
+
+    color:
+        white;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 23px;
+}
+
+
+.footer-content h3 span {
+
+    color:
+        var(--gold-light);
+}
+
+
+.footer-content p {
+
+    color:
+        #8f8288;
+
+    font-size: 11px;
+}
+
+
+.footer-content h4 {
+
+    margin-bottom: 15px;
+
+    color:
+        white;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+}
+
+
+.footer-content a {
+
+    display: block;
+
+    width: fit-content;
+
+    margin-bottom: 9px;
+
+    color:
+        #9f9298;
+
+    font-size: 10px;
+
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+
+.footer-content a:hover {
+
+    color:
+        var(--pink);
+
+    transform:
+        translateX(5px);
+}
+
+
+.copyright {
+
+    width:
+        min(1150px, 100%);
+
+    margin:
+        55px auto 0;
+
+    padding-top:
+        20px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.07);
+
+    color:
+        #71656b;
+
+    font-size: 9px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes wardrobeIntro {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(35px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes wardrobeFloat {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-7px);
+    }
+}
+
+
+@keyframes wardrobeGlow {
+
+    0%,
+    100% {
+
+        transform:
+            translate(0,0);
+    }
+
+    50% {
+
+        transform:
+            translate(25px,-20px);
+    }
+}
+
+
+@keyframes wardrobeExit {
+
+    to {
+
+        opacity: 0;
+    }
+}
+
+
+@keyframes productAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+
+        gap: 20px;
+    }
+
+
+    .category-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .product-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .catalogue-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .about {
+
+        grid-template-columns:
+            1fr;
+
+        gap: 45px;
+    }
+
+
+    .about-content {
+
+        max-width: 100%;
+    }
+
+
+    .footer-content {
+
+        grid-template-columns:
+            1fr 1fr;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* navigation */
+
+    .navbar {
+
+        min-height: 70px;
+    }
+
+
+    .logo {
+
+        font-size: 19px;
+    }
+
+
+    .menu-btn {
+
+        display: block;
+    }
+
+
+    .nav-links {
+
+        position: absolute;
+
+        top: 70px;
+        left: 4%;
+        right: 4%;
+
+        padding: 20px;
+
+        display: none;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 5px;
+
+        border-radius:
+            15px;
+
+        background:
+            rgba(255,250,248,.97);
+
+        box-shadow:
+            0 20px 50px
+            rgba(35,20,27,.15);
+    }
+
+
+    .nav-links.active {
+
+        display: flex;
+
+        animation:
+            menuAppear
+            .3s
+            ease
+            both;
+    }
+
+
+    .nav-links li a {
+
+        display: block;
+
+        padding:
+            12px
+            15px;
+    }
+
+
+    .nav-links a::after {
+
+        display: none;
+    }
+
+
+    /* dressing */
+
+    .wardrobe-hero {
+
+        padding-top:
+            115px;
+
+        min-height:
+            100vh;
+    }
+
+
+    .wardrobe-intro h1 {
+
+        font-size:
+            45px;
+
+        letter-spacing:
+            -2px;
+    }
+
+
+    .wardrobe-intro p:last-child {
+
+        max-width:
+            340px;
+
+        font-size:
+            11px;
+    }
+
+
+    .wardrobe-scene {
+
+        transform:
+            scale(.68);
+
+        margin-top:
+            -35px;
+
+        height:
+            410px;
+    }
+
+
+    .wardrobe-scene.opened {
+
+        transform:
+            scale(.68);
+    }
+
+
+    .wardrobe-button {
+
+        margin-top:
+            -65px;
+    }
+
+
+    /* catégories */
+
+    .categories,
+    .featured {
+
+        padding:
+            80px 5%;
+    }
+
+
+    .category-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .category-card {
+
+        height:
+            350px;
+    }
+
+
+    /* produits */
+
+    .product-grid,
+    .catalogue-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .product-image {
+
+        height:
+            430px;
+    }
+
+
+    .catalogue-product .product-image {
+
+        height:
+            430px;
+    }
+
+
+    /* catalogue */
+
+    .catalogue-hero {
+
+        min-height:
+            330px;
+
+        padding-top:
+            120px;
+    }
+
+
+    .catalogue {
+
+        padding:
+            70px 5% 90px;
+    }
+
+
+    .filters {
+
+        justify-content:
+            flex-start;
+
+        overflow-x:
+            auto;
+
+        flex-wrap:
+            nowrap;
+
+        padding-bottom:
+            8px;
+    }
+
+
+    .filter {
+
+        flex-shrink:
+            0;
+    }
+
+
+    /* about */
+
+    .about {
+
+        width:
+            90%;
+
+        margin:
+            70px auto;
+
+        gap:
+            35px;
+    }
+
+
+    .about-image {
+
+        height:
+            400px;
+    }
+
+
+    /* whatsapp */
+
+    .whatsapp-section {
+
+        padding:
+            80px
+            20px;
+    }
+
+
+    /* footer */
+
+    .footer-content {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            35px;
+    }
+}
+
+
+/* =========================================================
+   PETIT MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .wardrobe-intro h1 {
+
+        font-size:
+            39px;
+    }
+
+
+    .wardrobe-eyebrow {
+
+        font-size:
+            7px;
+
+        letter-spacing:
+            3px;
+    }
+
+
+    .wardrobe-scene {
+
+        transform:
+            scale(.55);
+
+        margin-top:
+            -60px;
+    }
+
+
+    .wardrobe-scene.opened {
+
+        transform:
+            scale(.55);
+    }
+
+
+    .wardrobe-button {
+
+        margin-top:
+            -100px;
+    }
+
+
+    .product-image,
+    .catalogue-product .product-image {
+
+        height:
+            390px;
+    }
+
+
+    .section-title {
+
+        margin-bottom:
+            35px;
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITÉ
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior:
+            auto !important;
+
+        animation-duration:
+            .01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            .01ms !important;
+    }
+}
+
+
+/* =========================================================
+   MENU MOBILE ANIMATION
+========================================================= */
+
+@keyframes menuAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(-10px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+/* =========================================================
+   PAGE CONTACT
+========================================================= */
+
+.contact-section {
+    width: min(1150px, 90%);
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+/* INTRO CONTACT */
+.contact-intro {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.contact-intro .gold-text {
+    margin-bottom: 12px;
+}
+
+.contact-intro h2 {
+    margin-bottom: 22px;
+    color: var(--black);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.05;
+}
+
+.contact-intro h2 span {
+    color: var(--pink-dark);
+}
+
+.contact-intro > p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* CARTES CONTACT */
+.contact-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    min-height: 250px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    background: var(--white);
+
+    box-shadow:
+        0 10px 35px rgba(35, 20, 27, .05);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        border-color .4s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+
+    border-color:
+        rgba(189, 113, 143, .25);
+
+    box-shadow:
+        0 22px 50px rgba(35, 20, 27, .12);
+}
+
+
+/* ICÔNE */
+.contact-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: var(--gold);
+    background: var(--pink-light);
+
+    font-size: 17px;
+    font-weight: 800;
+
+    transition:
+        transform .4s ease,
+        background .4s ease;
+}
+
+.contact-card:hover .contact-icon {
+    transform: scale(1.08) rotate(5deg);
+    background: var(--cream-dark);
+}
+
+
+/* TITRE CARTE */
+.contact-card h3 {
+    margin-bottom: 7px;
+
+    color: var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 21px;
+}
+
+
+/* DESCRIPTION */
+.contact-card p {
+    margin-bottom: 14px;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* LIEN */
+.contact-card > span {
+    color: var(--pink-dark);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+
+    transition:
+        transform .3s ease,
+        color .3s ease;
+}
+
+.contact-card:hover > span {
+    color: var(--black);
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   FORMULAIRE CONTACT
+========================================================= */
+
+.contact-form-section {
+    padding: 100px 5%;
+    background: var(--cream-dark);
+}
+
+.contact-form-container {
+    width: min(1050px, 100%);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 70px;
+
+    align-items: center;
+}
+
+.contact-form-container > div:first-child {
+    max-width: 450px;
+}
+
+.contact-form-container h2 {
+    margin-bottom: 20px;
+
+    color: var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(38px, 5vw, 55px);
+
+    line-height: 1.05;
+}
+
+.contact-form-container > div:first-child > p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* FORM */
+.contact-form {
+    padding: 35px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 20px;
+
+    background: var(--white);
+
+    box-shadow:
+        0 20px 60px
+        rgba(35, 20, 27, .08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: var(--black);
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border:
+        1px solid
+        rgba(48, 39, 43, .12);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    color: var(--text);
+    background: var(--cream);
+
+    font-size: 12px;
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.form-group textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--pink-dark);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(189, 113, 143, .10);
+}
+
+.contact-form .btn {
+    width: 100%;
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   CONTACT MOBILE
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-form-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .contact-form-container > div:first-child {
+        max-width: 650px;
+        margin: auto;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .contact-section {
+        width: 90%;
+        padding: 75px 0;
+    }
+
+    .contact-intro {
+        margin-bottom: 40px;
+    }
+
+    .contact-intro h2 {
+        font-size: 40px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-card {
+        min-height: 220px;
+    }
+
+    .contact-form-section {
+        padding: 75px 5%;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 40px;
+    }
+}
+/* =========================================================
+   PAGE PRODUIT — DÉTAIL
+========================================================= */
+
+.product-detail {
+    width: min(1150px, 90%);
+    min-height: 750px;
+    margin: 0 auto;
+    padding: 145px 0 90px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   IMAGE PRODUIT
+========================================================= */
+
+.product-detail-image {
+    position: relative;
+
+    width: 100%;
+    height: 600px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: var(--cream-dark);
+
+    box-shadow:
+        0 25px 60px
+        rgba(35, 20, 27, .10);
+}
+
+.product-detail-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform .7s ease;
+}
+
+.product-detail-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================================
+   INFORMATIONS PRODUIT
+========================================================= */
+
+.product-detail-info {
+    width: 100%;
+    max-width: 500px;
+}
+
+.product-detail-info .gold-text {
+    margin-bottom: 12px;
+}
+
+.product-detail-info h1 {
+    margin-bottom: 10px;
+
+    color: var(--black);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(38px, 5vw, 58px);
+
+    line-height: 1.05;
+}
+
+.detail-price {
+    margin-bottom: 22px;
+
+    color: var(--gold);
+
+    font-size: 17px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   SÉPARATEUR
+========================================================= */
+
+.separator {
+    width: 55px;
+    height: 2px;
+
+    margin-bottom: 25px;
+
+    background: var(--pink-dark);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.product-description {
+    margin-bottom: 30px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.option {
+    margin-bottom: 23px;
+}
+
+.option h3 {
+    margin-bottom: 10px;
+
+    color: var(--black);
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   TAILLES
+========================================================= */
+
+.sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.sizes button {
+    min-width: 45px;
+    height: 42px;
+
+    padding: 0 13px;
+
+    border:
+        1px solid
+        rgba(48, 39, 43, .15);
+
+    border-radius: 8px;
+
+    color: var(--text);
+    background: white;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    transition:
+        all .3s ease;
+}
+
+.sizes button:hover,
+.sizes button.active {
+    color: white;
+    background: var(--black);
+    border-color: var(--black);
+}
+
+
+/* =========================================================
+   COULEUR
+========================================================= */
+
+#color {
+    width: 100%;
+    max-width: 300px;
+
+    padding: 13px 15px;
+
+    border:
+        1px solid
+        rgba(48, 39, 43, .15);
+
+    border-radius: 9px;
+
+    outline: none;
+
+    color: var(--text);
+    background: white;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+#color:focus {
+    border-color: var(--pink-dark);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(189, 113, 143, .10);
+}
+
+
+/* =========================================================
+   QUANTITÉ
+========================================================= */
+
+#quantity {
+    width: 100px;
+
+    padding: 13px 15px;
+
+    border:
+        1px solid
+        rgba(48, 39, 43, .15);
+
+    border-radius: 9px;
+
+    outline: none;
+
+    color: var(--text);
+    background: white;
+
+    font-size: 12px;
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+#quantity:focus {
+    border-color: var(--pink-dark);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(189, 113, 143, .10);
+}
+
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+.order-whatsapp {
+    width: 100%;
+    max-width: 380px;
+
+    margin-top: 8px;
+    padding: 16px 25px;
+
+    border: none;
+    border-radius: 50px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            110deg,
+            #249b61,
+            #1f8a56
+        );
+
+    font-size: 11px;
+    font-weight: 800;
+
+    box-shadow:
+        0 12px 30px
+        rgba(36, 155, 97, .20);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.order-whatsapp:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 35px
+        rgba(36, 155, 97, .30);
+}
+
+
+/* =========================================================
+   RETOUR BOUTIQUE
+========================================================= */
+
+.back-link {
+    display: block;
+
+    width: fit-content;
+
+    margin-top: 20px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+.back-link:hover {
+    color: var(--pink-dark);
+
+    transform:
+        translateX(-5px);
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .product-detail {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+        padding-top: 130px;
+    }
+
+    .product-detail-image {
+        height: 550px;
+    }
+
+    .product-detail-info {
+        max-width: 700px;
+        margin: auto;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .product-detail {
+        width: 90%;
+
+        padding:
+            110px
+            0
+            70px;
+
+        gap: 35px;
+    }
+
+    .product-detail-image {
+        height: 430px;
+
+        border-radius: 16px;
+    }
+
+    .product-detail-info {
+        width: 100%;
+    }
+
+    .product-detail-info h1 {
+        font-size: 40px;
+    }
+
+    .product-description {
+        font-size: 12px;
+    }
+
+    .order-whatsapp {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================================================
+   PETIT MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .product-detail {
+        padding-top: 100px;
+    }
+
+    .product-detail-image {
+        height: 390px;
+    }
+
+    .product-detail-info h1 {
+        font-size: 36px;
+    }
+}

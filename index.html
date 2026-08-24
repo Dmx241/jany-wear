@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>JANY'S WEAR | Mode féminine</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVIGATION
+========================================== -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+            JANY'S <span>WEAR</span>
+        </a>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">
+                    Accueil
+                </a>
+            </li>
+
+            <li>
+                <a href="catalogue.html">
+                    Boutique
+                </a>
+            </li>
+
+            <li>
+                <a href="#categories">
+                    Catégories
+                </a>
+            </li>
+
+            <li>
+                <a href="#about">
+                    À propos
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+            aria-label="Ouvrir le menu"
+        >
+            ☰
+        </button>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+<!-- ==========================================
+     HERO — GRAND DRESSING
+========================================== -->
+
+<section
+    class="wardrobe-hero"
+    id="wardrobeHero"
+>
+
+
+    <!-- GLOW -->
+
+    <div class="wardrobe-glow glow-one"></div>
+
+    <div class="wardrobe-glow glow-two"></div>
+
+
+
+    <!-- INTRO -->
+
+    <div class="wardrobe-intro">
+
+        <p class="wardrobe-eyebrow">
+            BIENVENUE CHEZ JANY'S WEAR
+        </p>
+
+
+        <h1>
+
+            Votre style,
+
+            <br>
+
+            <span>
+                votre élégance.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Découvrez notre collection féminine,
+            tendance et accessible.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SCÈNE ARMOIRE -->
+
+    <div
+        class="wardrobe-scene"
+        id="wardrobeScene"
+    >
+
+
+        <!-- OMBRE -->
+
+        <div class="wardrobe-shadow"></div>
+
+
+
+        <!-- ARMOIRE -->
+
+        <div class="wardrobe">
+
+
+            <!-- INTÉRIEUR -->
+
+            <div class="wardrobe-interior">
+
+
+                <!-- LUMIÈRE -->
+
+                <div class="wardrobe-light"></div>
+
+
+
+                <!-- BARRE -->
+
+                <div class="clothes-bar"></div>
+
+
+
+                <!-- CINTRE 1 -->
+
+                <div class="hanger hanger-1">
+
+                    <div class="hanger-hook"></div>
+
+                    <div class="hanger-clothes"></div>
+
+                </div>
+
+
+
+                <!-- CINTRE 2 -->
+
+                <div class="hanger hanger-2">
+
+                    <div class="hanger-hook"></div>
+
+                    <div class="hanger-clothes"></div>
+
+                </div>
+
+
+
+                <!-- CINTRE 3 -->
+
+                <div class="hanger hanger-3">
+
+                    <div class="hanger-hook"></div>
+
+                    <div class="hanger-clothes"></div>
+
+                </div>
+
+
+
+                <!-- CINTRE 4 -->
+
+                <div class="hanger hanger-4">
+
+                    <div class="hanger-hook"></div>
+
+                    <div class="hanger-clothes"></div>
+
+                </div>
+
+
+
+                <!-- ÉTAGÈRES -->
+
+                <div class="wardrobe-shelf shelf-one"></div>
+
+                <div class="wardrobe-shelf shelf-two"></div>
+
+
+
+                <!-- SAC -->
+
+                <div class="wardrobe-bag"></div>
+
+
+
+                <!-- CHAUSSURES -->
+
+                <div class="wardrobe-shoe shoe-one"></div>
+
+                <div class="wardrobe-shoe shoe-two"></div>
+
+
+
+                <!-- LOGO INTÉRIEUR -->
+
+                <div class="wardrobe-sign">
+
+                    <small>
+                        COLLECTION
+                    </small>
+
+                    <strong>
+                        JANY'S
+                    </strong>
+
+                    <span>
+                        WEAR
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 PORTE GAUCHE
+            ================================== -->
+
+            <div class="wardrobe-door door-left">
+
+                <div class="door-frame">
+
+                    <div class="door-panel">
+
+                        <div class="door-decoration"></div>
+
+
+                        <div class="door-logo">
+
+                            JANY'S
+
+                            <span>
+                                WEAR
+                            </span>
+
+                        </div>
+
+
+                        <div class="door-handle"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 PORTE DROITE
+            ================================== -->
+
+            <div class="wardrobe-door door-right">
+
+                <div class="door-frame">
+
+                    <div class="door-panel">
+
+                        <div class="door-decoration"></div>
+
+
+                        <div class="door-logo">
+
+                            JANY'S
+
+                            <span>
+                                WEAR
+                            </span>
+
+                        </div>
+
+
+                        <div class="door-handle"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- BASE -->
+
+            <div class="wardrobe-base"></div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================
+         BOUTON DRESSING
+    ================================== -->
+
+    <button
+        type="button"
+        class="wardrobe-button"
+        id="wardrobeButton"
+    >
+
+        <span class="button-sparkle">
+            ✦
+        </span>
+
+
+        <span class="wardrobe-button-text">
+            Ouvrir mon dressing
+        </span>
+
+
+        <span class="button-arrow">
+            →
+        </span>
+
+    </button>
+
+
+
+    <p class="wardrobe-hint">
+
+        Cliquez pour découvrir la collection
+
+    </p>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     CATÉGORIES
+========================================== -->
+
+<section
+    class="categories"
+    id="categories"
+>
+
+
+    <div class="section-title">
+
+        <p>
+            NOTRE SÉLECTION
+        </p>
+
+        <h2>
+            Catégories
+        </h2>
+
+    </div>
+
+
+
+    <div class="category-grid">
+
+
+        <!-- ROBES -->
+
+        <a
+            href="catalogue.html"
+            class="category-card"
+        >
+
+            <img
+                src="images/robes.jpg"
+                alt="Robes"
+            >
+
+
+            <div>
+
+                <h3>
+                    Robes
+                </h3>
+
+                <span>
+                    Découvrir →
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- ENSEMBLES -->
+
+        <a
+            href="catalogue.html"
+            class="category-card"
+        >
+
+            <img
+                src="images/ensembles.jpg"
+                alt="Ensembles"
+            >
+
+
+            <div>
+
+                <h3>
+                    Ensembles
+                </h3>
+
+                <span>
+                    Découvrir →
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- TOPS -->
+
+        <a
+            href="catalogue.html"
+            class="category-card"
+        >
+
+            <img
+                src="images/tops.jpg"
+                alt="Tops"
+            >
+
+
+            <div>
+
+                <h3>
+                    Tops
+                </h3>
+
+                <span>
+                    Découvrir →
+                </span>
+
+            </div>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     PRODUITS VEDETTES
+========================================== -->
+
+<section class="featured">
+
+
+    <div class="section-title">
+
+        <p>
+            JANY'S WEAR
+        </p>
+
+        <h2>
+            Nos pièces du moment
+        </h2>
+
+    </div>
+
+
+
+    <div
+        class="product-grid"
+        id="featuredProducts"
+    >
+
+        <div class="featured-loading">
+
+            <div class="loading-spinner"></div>
+
+            <p>
+                Chargement de la collection...
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="center">
+
+        <a
+            href="catalogue.html"
+            class="btn btn-outline"
+        >
+            Voir toute la boutique
+        </a>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     À PROPOS
+========================================== -->
+
+<section
+    class="about"
+    id="about"
+>
+
+
+    <div class="about-image">
+
+        <img
+            src="images/about.jpg"
+            alt="JANY'S WEAR"
+        >
+
+    </div>
+
+
+
+    <div class="about-content">
+
+        <p class="gold-text">
+            NOTRE HISTOIRE
+        </p>
+
+
+        <h2>
+
+            Bienvenue chez
+
+            <br>
+
+            <span>
+                JANY'S WEAR
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            JANY'S WEAR est une boutique de mode
+            féminine pensée pour les femmes qui
+            souhaitent associer tendance, élégance
+            et accessibilité.
+
+        </p>
+
+
+        <p>
+
+            Nous sélectionnons soigneusement nos pièces
+            afin de vous proposer des vêtements qui
+            correspondent aux tendances du moment.
+
+        </p>
+
+
+        <a
+            href="contact.html"
+            class="btn"
+        >
+            Nous contacter
+        </a>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     WHATSAPP
+========================================== -->
+
+<section class="whatsapp-section">
+
+
+    <h2>
+        Une question sur un article ?
+    </h2>
+
+
+    <p>
+
+        Notre équipe est disponible
+        sur WhatsApp.
+
+    </p>
+
+
+    <a
+        href="https://wa.me/24174606670"
+        target="_blank"
+        rel="noopener"
+        class="whatsapp-btn"
+    >
+
+        Commander sur WhatsApp
+
+    </a>
+
+
+</section>
+
+
+</main>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+
+                JANY'S
+                <span>WEAR</span>
+
+            </h3>
+
+
+            <p>
+                La mode féminine, autrement.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Navigation
+            </h4>
+
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+
+            <a href="catalogue.html">
+                Boutique
+            </a>
+
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Suivez-nous
+            </h4>
+
+
+            <a href="#">
+                Instagram
+            </a>
+
+
+            <a href="https://wa.me/24174606670">
+                WhatsApp
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="copyright">
+
+        © 2026 JANY'S WEAR —
+        Tous droits réservés.
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- ==========================================
+     SUPABASE
+========================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+></script>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT PRODUITS
+========================================== -->
+
+<script src="js/produits.js"></script>
+
+
+<!-- ==========================================
+     JAVASCRIPT PRINCIPAL
+========================================== -->
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

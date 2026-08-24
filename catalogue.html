@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Boutique | JANY'S WEAR</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<header class="header catalogue-header">
+
+    <nav class="navbar">
+
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+            JANY'S <span>WEAR</span>
+        </a>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">
+                    Accueil
+                </a>
+            </li>
+
+            <li>
+                <a href="catalogue.html">
+                    Boutique
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#categories">
+                    Catégories
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#about">
+                    À propos
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+            aria-label="Ouvrir le menu"
+        >
+            ☰
+        </button>
+
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+
+    <section class="catalogue-hero">
+
+        <p>
+            JANY'S WEAR
+        </p>
+
+        <h1>
+            Notre boutique
+        </h1>
+
+        <span>
+            Découvrez notre sélection
+            de pièces tendance.
+        </span>
+
+    </section>
+
+
+
+    <!-- =========================================
+         CATALOGUE
+    ========================================== -->
+
+    <section class="catalogue">
+
+
+        <div class="filters">
+
+
+            <button
+                class="filter active"
+                data-category="all"
+            >
+                Tout
+            </button>
+
+
+            <button
+                class="filter"
+                data-category="robes"
+            >
+                Robes
+            </button>
+
+
+            <button
+                class="filter"
+                data-category="sacs"
+            >
+                sacs 
+            </button>
+
+
+            <button
+                class="filter"
+                data-category="tops"
+            >
+                Tops
+            </button>
+
+
+            <button
+                class="filter"
+                data-category="bas"
+            >
+                Bas
+            </button>
+
+
+        </div>
+
+
+
+        <div
+            class="product-grid catalogue-grid"
+            id="productGrid"
+        >
+
+            <!-- Produits chargés depuis Supabase -->
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+                JANY'S <span>WEAR</span>
+            </h3>
+
+            <p>
+                La mode féminine, autrement.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Navigation
+            </h4>
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+            <a href="catalogue.html">
+                Boutique
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Suivez-nous
+            </h4>
+
+            <a href="#">
+                Instagram
+            </a>
+
+            <a href="#">
+                WhatsApp
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="copyright">
+
+        © 2026 JANY'S WEAR —
+        Tous droits réservés.
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- SUPABASE -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+></script>
+
+
+<!-- JANY'S WEAR -->
+
+<script src="js/produits.js"></script>
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

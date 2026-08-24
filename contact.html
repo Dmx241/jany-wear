@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Contact | JANY'S WEAR</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVIGATION
+========================================== -->
+
+<header class="header catalogue-header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            JANY'S <span>WEAR</span>
+        </a>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Accueil</a>
+            </li>
+
+            <li>
+                <a href="catalogue.html">Boutique</a>
+            </li>
+
+            <li>
+                <a href="index.html#categories">
+                    Catégories
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#about">
+                    À propos
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+        >
+            ☰
+        </button>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+<!-- ==========================================
+     HERO CONTACT
+========================================== -->
+
+<section class="catalogue-hero">
+
+    <p>JANY'S WEAR</p>
+
+    <h1>Contactez-nous</h1>
+
+    <span>
+        Une question ? Nous sommes à votre écoute.
+    </span>
+
+</section>
+
+
+
+<!-- ==========================================
+     CONTACT
+========================================== -->
+
+<section class="contact-section">
+
+
+    <div class="contact-intro">
+
+        <p class="gold-text">
+         PARLONS MODE
+        </p>
+
+        <h2>
+            Nous sommes là<br>
+            <span>pour vous.</span>
+        </h2>
+
+        <p>
+            Pour une question concernant un article,
+            une taille, une commande ou simplement
+            pour découvrir nos nouveautés,
+            contactez JANY'S WEAR.
+        </p>
+
+    </div>
+
+
+
+    <div class="contact-grid">
+
+
+        <!-- WHATSAPP -->
+
+        <a
+            href="https://wa.me/241XXXXXXXXX"
+            target="_blank"
+            class="contact-card"
+        >
+
+            <div class="contact-icon">
+                W
+            </div>
+
+            <h3>
+                WhatsApp
+            </h3>
+
+            <p>
+                Commandes et renseignements
+            </p>
+
+            <span>
+                Nous écrire →
+            </span>
+
+        </a>
+
+
+
+        <!-- INSTAGRAM -->
+
+        <a
+            href="#"
+            target="_blank"
+            class="contact-card"
+        >
+
+            <div class="contact-icon">
+                IG
+            </div>
+
+            <h3>
+                Instagram
+            </h3>
+
+            <p>
+                Découvrez nos nouveautés
+            </p>
+
+            <span>
+                Voir notre Instagram →
+            </span>
+
+        </a>
+
+
+
+        <!-- EMAIL -->
+
+        <a
+            href="mailto:contact@janyswear.com"
+            class="contact-card"
+        >
+
+            <div class="contact-icon">
+                @
+            </div>
+
+            <h3>
+                E-mail
+            </h3>
+
+            <p>
+                Pour toute demande
+            </p>
+
+            <span>
+                Envoyer un e-mail →
+            </span>
+
+        </a>
+
+
+
+        <!-- LOCALISATION -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                +
+            </div>
+
+            <h3>
+                Localisation
+            </h3>
+
+            <p>
+                Gabon
+            </p>
+
+            <span>
+                Vente au Gabon
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     FORMULAIRE
+========================================== -->
+
+<section class="contact-form-section">
+
+
+    <div class="contact-form-container">
+
+
+        <div>
+
+            <p class="gold-text">
+                UNE DEMANDE ?
+            </p>
+
+            <h2>
+                Écrivez-nous.
+            </h2>
+
+            <p>
+                Remplissez le formulaire et nous
+                vous répondrons dès que possible.
+            </p>
+
+        </div>
+
+
+
+        <form
+            class="contact-form"
+            onsubmit="sendContactMessage(event)"
+        >
+
+
+            <div class="form-group">
+
+                <label for="name">
+                    Votre nom
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Votre nom"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="email">
+                    Votre e-mail
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="exemple@email.com"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Votre message
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Écrivez votre message..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="btn"
+            >
+                Envoyer le message
+            </button>
+
+
+        </form>
+
+
+    </div>
+
+
+</section>
+
+
+</main>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+                JANY'S <span>WEAR</span>
+            </h3>
+
+            <p>
+                La mode féminine, autrement.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Navigation
+            </h4>
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+            <a href="catalogue.html">
+                Boutique
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Suivez-nous
+            </h4>
+
+            <a href="#">
+                Instagram
+            </a>
+
+            <a href="https://wa.me/24174606670">
+                WhatsApp
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 JANY'S WEAR —
+        Tous droits réservés.
+
+    </div>
+
+
+</footer>
+
+
+
+<script src="js/produits.js"></script>
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

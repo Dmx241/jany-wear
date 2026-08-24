@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Produit | JANY'S WEAR</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+
+<body>
+
+
+
+<header class="header catalogue-header">
+
+
+    <nav class="navbar">
+
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+            JANY'S <span>WEAR</span>
+        </a>
+
+
+
+        <ul class="nav-links">
+
+
+            <li>
+                <a href="index.html">
+                    Accueil
+                </a>
+            </li>
+
+
+            <li>
+                <a href="catalogue.html">
+                    Boutique
+                </a>
+            </li>
+
+
+            <li>
+                <a href="index.html#categories">
+                    Catégories
+                </a>
+            </li>
+
+
+            <li>
+                <a href="index.html#about">
+                    À propos
+                </a>
+            </li>
+
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+
+        </ul>
+
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+            aria-label="Ouvrir le menu"
+        >
+            ☰
+        </button>
+
+
+    </nav>
+
+
+</header>
+
+
+
+<main>
+
+
+    <section class="product-detail">
+
+
+        <!-- ======================================
+             IMAGE
+        ======================================= -->
+
+        <div class="product-detail-image">
+
+
+            <img
+                src=""
+                alt=""
+                id="productImage"
+            >
+
+
+        </div>
+
+
+
+        <!-- ======================================
+             INFORMATIONS
+        ======================================= -->
+
+        <div class="product-detail-info">
+
+
+            <p class="gold-text">
+                JANY'S WEAR
+            </p>
+
+
+
+            <h1 id="productName">
+                Produit
+            </h1>
+
+
+
+            <p
+                class="detail-price"
+                id="productPrice"
+            >
+                0 FCFA
+            </p>
+
+
+
+            <div class="separator"></div>
+
+
+
+            <p class="product-description">
+                Description du produit.
+            </p>
+
+
+
+            <!-- TAILLES -->
+
+            <div class="option">
+
+
+                <h3>
+                    Choisir une taille
+                </h3>
+
+
+
+                <div class="sizes">
+
+                    <!-- Généré par Supabase -->
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- COULEURS -->
+
+            <div class="option">
+
+
+                <h3>
+                    Couleur
+                </h3>
+
+
+
+                <select id="color">
+
+                    <!-- Généré par Supabase -->
+
+                </select>
+
+
+            </div>
+
+
+
+            <!-- QUANTITÉ -->
+
+            <div class="option">
+
+
+                <h3>
+                    Quantité
+                </h3>
+
+
+
+                <input
+                    type="number"
+                    id="quantity"
+                    value="1"
+                    min="1"
+                >
+
+
+            </div>
+
+
+
+            <!-- WHATSAPP -->
+
+            <button
+                class="order-whatsapp"
+                onclick="orderWhatsApp()"
+            >
+
+                Commander sur WhatsApp
+
+            </button>
+
+
+
+            <a
+                href="catalogue.html"
+                class="back-link"
+            >
+
+                ← Retour à la boutique
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+
+            <h3>
+                JANY'S <span>WEAR</span>
+            </h3>
+
+
+            <p>
+                La mode féminine, autrement.
+            </p>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Navigation
+            </h4>
+
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+
+            <a href="catalogue.html">
+                Boutique
+            </a>
+
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Suivez-nous
+            </h4>
+
+
+            <a href="#">
+                Instagram
+            </a>
+
+
+            <a href="#">
+                WhatsApp
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="copyright">
+
+        © 2026 JANY'S WEAR —
+        Tous droits réservés.
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- SUPABASE -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+></script>
+
+
+
+<script src="js/produits.js"></script>
+
+<script src="js/script.js"></script>
+
+
+
+</body>
+
+</html>
